@@ -72,10 +72,9 @@ buffer overflow.
 ## What was done
 
 - Wrote and compiled the C programs for every lab above.
-- Ran them and took screenshots of the output for labs 5, 6 and 7 and for lecture 8. Labs 2 to 3.2
-  only have a text sample of the output for now.
-- Answered the questions from lecture 8 (arrays, pointers, strings, arrays of strings and structs)
-  and the questions from lab 7.
+- Ran them and took screenshots of the output for every lab (2 to 7) and for lecture 8.
+- Answered the questions from lecture 8 (arrays, pointers, strings, arrays of strings and structs),
+  lab 7, and the verification and post-lab questions for labs 2.1, 3.1 and 3.2.
 - Wrote reports for labs 5 and 6, for the arrays and strings work, and for lab 7. The reports are
   not in this repo, only the code and output are.
 
@@ -89,9 +88,7 @@ buffer overflow.
 
 ## Still to do
 
-- Run labs 2 to 3.2 on my own machine and replace the sample outputs with real screenshots.
-- Add the GDB outputs for labs 3.1 and 3.2, and the `readelf` and `ldd` outputs for lab 2.1.
-- Answer the knowledge check questions in the Lab 2.1 and post-lab questions in labs 3.1 and 3.2.
+- Answer question 4 of the Lab 2.1 knowledge check (the sheet asks "what does bookmark mean", which I need to check with the teacher).
 
 ## Running the programs
 
