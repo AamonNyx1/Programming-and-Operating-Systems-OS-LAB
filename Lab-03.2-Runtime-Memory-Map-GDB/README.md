@@ -1,13 +1,13 @@
-# Lab 3.2: Runtime Memory Map with GDB (BSS, Heap, Stack)
+# Lab 3.2 - Runtime memory map with GDB
 
-Lab sheet file name: `OS_3_2_Lab`.
+### demo.c
 
-## Program (`code/`)
+Has an uninitialized global (`.bss`), a local variable (stack) and a `malloc`ed int (heap) and
+prints the address of each.
 
-`demo.c` has one uninitialized global variable (`.bss`), one local variable (Stack) and
-one `malloc` allocation (Heap), and prints the address of each.
+![output of demo](Output/Demo.png)
 
-## Commands used in this lab
+## GDB part
 
 ```
 gcc -g demo.c -o demo
@@ -28,6 +28,4 @@ gdb ./demo
 readelf -l demo
 ```
 
-## Status
-
-Code is taken from the lab sheet. Output screenshots are still to be added.
+The GDB output is not added yet.

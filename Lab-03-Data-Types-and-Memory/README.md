@@ -1,22 +1,26 @@
-# Lab 3: Data Types and OS Memory Management
+# Lab 3 - Data types and memory
 
-Lab sheet file name: `OS_3_Lab`.
+Three programs about how big the data types are and where different kinds of variables end up in
+memory.
 
-## Programs (`code/`)
+### datatype_sizes.c
 
-| File | What it shows |
-|---|---|
-| `datatype_sizes.c` | Size of each data type with `sizeof` |
-| `variable_addresses.c` | Addresses of variables in the Data, BSS, Stack and Heap segments |
-| `heap_pointer.c` | A pointer on the Stack pointing to memory on the Heap |
+Prints the size of `char`, `int`, `float`, `double`, `long` and a pointer using `sizeof`.
 
-## How to run
+![output of datatype_sizes](Output/Datatype_sizes.png)
 
-```
-gcc datatype_sizes.c -o datatype_sizes
-./datatype_sizes
-```
+### variable_addresses.c
 
-## Status
+Declares a global, an uninitialized global, a local, a static local and a `malloc`ed variable and
+prints the address of each one.
 
-Code is taken from the lab sheet. Output screenshots are still to be added.
+![output of variable_addresses](Output/Variable_addresses.png)
+
+The stack addresses are much higher than the data, BSS and heap ones, and all of them change every
+time the program is run.
+
+### heap_pointer.c
+
+The pointer variable itself lives on the stack, but what it points to is on the heap.
+
+![output of heap_pointer](Output/Heap_pointer.png)

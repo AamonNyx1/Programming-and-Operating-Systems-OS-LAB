@@ -1,25 +1,24 @@
-# Lab 2.1: C Libraries, Linking and ELF Structure
+# Lab 2.1 - C libraries, linking and ELF
 
-Lab sheet title: "Lab 2: C Libraries, Linking, and ELF Executable Structure" (file name `Lab_2_1`).
+### procinfo.c
 
-## Program (`code/`)
+Prints the process ID, the parent ID and the current time. It uses `getpid()`, `getppid()`,
+`time()` and `asctime()`, which all come from the C library (libc), so it is a good program for
+looking at how things get linked.
 
-`procinfo.c` prints the process ID, parent process ID and current time using library
-functions from `stdio.h`, `unistd.h` and `time.h`.
+![output of procinfo](Output/procinfo.png)
 
-## Commands used in this lab
+## Commands for this lab
 
 ```
-gcc procinfo.c -o procinfo                  # dynamic linking (default)
-gcc -static procinfo.c -o procinfo_static   # static linking
-ls -lh procinfo procinfo_static             # compare file sizes
+gcc procinfo.c -o procinfo                  # dynamic (default)
+gcc -static procinfo.c -o procinfo_static   # static
+ls -lh procinfo procinfo_static             # compare the sizes
 readelf -h procinfo                         # ELF header
 readelf -l procinfo                         # program headers
-readelf -d procinfo                         # dynamic section (NEEDED libraries)
-ldd procinfo                                # where the shared libraries are found
-ldd procinfo_static                         # "not a dynamic executable"
+readelf -d procinfo                         # dynamic section
+ldd procinfo                                # shared libraries
+ldd procinfo_static                         # not a dynamic executable
 ```
 
-## Status
-
-Code is taken from the lab sheet. Output screenshots are still to be added.
+The readelf and ldd outputs are not added yet.

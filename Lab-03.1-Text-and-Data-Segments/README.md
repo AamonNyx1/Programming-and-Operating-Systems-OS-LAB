@@ -1,13 +1,13 @@
-# Lab 3.1: Text and Initialized Data Segments (GDB)
+# Lab 3.1 - Text and data segments
 
-Lab sheet file name: `OS_3_1_Lab`.
+### demo2.c
 
-## Program (`code/`)
+Has an initialized global variable (`.data`), a string literal (`.rodata`) and a function (`.text`)
+and prints the address of each of them.
 
-`demo2.c` has one initialized global variable (`.data`), one string literal (`.rodata`)
-and one function (`.text`), and prints the address of each.
+![output of demo2](Output/Demo2.png)
 
-## Commands used in this lab
+## GDB part
 
 ```
 gcc -g demo2.c -o demo2
@@ -24,6 +24,4 @@ gdb ./demo2
 (gdb) quit
 ```
 
-## Status
-
-Code is taken from the lab sheet. Output screenshots are still to be added.
+The GDB output is not added yet.
